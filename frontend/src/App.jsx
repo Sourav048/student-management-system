@@ -7,8 +7,7 @@ import Students from './pages/Students';
 
 import './App.css';
 
-const API_URL = 'http://localhost:8080/students';
-
+const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:8080/students';
 function App() {
 
   const [students, setStudents] = useState([]);
